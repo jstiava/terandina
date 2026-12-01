@@ -81,4 +81,5 @@ Below is an insider look at the administrative panel for the website where manag
 - [ ] Allow static-revalidation in production of the RSS feed.
 
 ### TODOs
-- [ ] Upgrade to Payload CMS
+- [ x] Upgrade to Payload CMS
+- [ ] https://terandina.com/.well-known/apple-developer-merchantid-domain-association
